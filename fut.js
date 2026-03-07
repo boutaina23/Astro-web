@@ -105,7 +105,7 @@ document.querySelector('.heingabe').addEventListener('submit', async function(ev
     if (action === 'generateHoroscope') {
 
     const apiUrl = 'https://json.freeastrologyapi.com/planets';
-    const apiiKey = 'zu5LdviOxX7cKOsQUHMnh7PfnC2t0mUQ7FukcXU1';
+    const apiiKey = 'bzmpJhEjqd9FxxctLGULC4BqfB3TytkO4e7D21WK';
 
     const firstName = document.getElementById('hvname').value;
     const lastName = document.getElementById('hnname').value;
@@ -501,3 +501,4 @@ if (seventhhr== 11){
     }
 
 }})
+
