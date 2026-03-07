@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>astroweb</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+<body id="horobody">
+    <script src="horoskope1.js" defer></script>
+       <h1>ASTROWEB</h1>
+       <div class="profilcontainer">
+        <div class="profilicon"><img src="profil1.webp"></div>
+        <div class="profiltext">Mein Profil</div>
+    </div>
+        <div class="container1" >
+         <div class="bar1"></div>
+         <div class="bar2"></div>
+         <div class="bar3"></div>
+        </div>
+        <br>
+    <hr>
+    <table id="tabelle" style="display: none;">
+     <tr>
+         <td id="ho" class="td1"><a href="index.html">Startseite</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="horoskopeberechnen.html">Horoskope berechnen</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="QWSPZM.html">Quiz:<br> Welches Sternzeichen passt zu dir?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="QFS.html">Quiz:<br>Mit welchem Sternzeichen solltest du dich anfreunden?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="fut.html">Fragen & Tipps</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="memory.html">Memory Spiel</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="infos.html">Resourcen & Informationen</a></td>
+     </tr>
+    </table>
+       <h2 id="hb">Horoskope berechnen</h2>
+       <div class="content1">
+        
+        
+       <form class="heingabe">
+       <div>
+        <label for="hvname">Vorname: &nbsp; &nbsp;</label>
+        <input type="text" id="hvname" name="hvname" placeholder="Vorname"  required>
+       </div>
+        <div>
+        <label for="hnname">Nachname:&nbsp; </label>
+        <input type="text" id="hnname" name="hnname" placeholder="Nachname">
+       </div>
+       <div>
+        <label for="gtag">Geburtstag:&nbsp;</label>
+        <input type="date" id="gtag" name="gtag" required>
+       </div>
+       <div>
+        <label for="gzeit">Geburtszeit:</label>
+        <input type="time" id="gzeit" name="gzeit">
+       </div>
+       <div>
+       <label for="gort">Geburtsort:</label>
+       <input type="text" id="stadteingabe" placeholder="Stadt eingeben" required>
+       </div>
+       <button type="button" id="stadtsuchen">Suchen</button>
+       <p>Breitengrad: <span id="latitude">-</span></p>
+       <p>Längengrad: <span id="longitude">-</span></p>
+       <p>Zeitzone: <span id="timezone">-</span></p>
+       <button type='submit' name="action" value="generateHoroscope" >Horoskop generieren</button>
+       </div>
+    </form>
+    </div>
+    <div class="content2">
+    <div id="horoscopeOutput"></div>
+    <div class="chart-container"><img id="kimg" src="sternzeichenkreis.png"><img><div id="birth-chart"><div id="kkreis"></div></div></div>
+    <table id="ptable">
+        <tr class="pt">
+            <td class="htable pt">Planeten</td>
+            <td class="htable" >Symbol</td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Sonne</td>
+            <td><img class="tplanet" src="sunicon.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Mond</td>
+            <td><img class="tplanet" src="mond2.webp"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Mars</td>
+            <td><img class="tplanet" src="mars2.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Venus</td>
+            <td><img class="tplanet" src="venusicon.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Jupiter</td>
+            <td><img class="tplanet" src="jupitericon.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Merkur</td>
+            <td><img class="tplanet" src="merkur2.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Saturn</td>
+            <td><img class="tplanet" src="saturn2.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Uranus</td>
+            <td><img class="tplanet" src="uranusicon.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Neptun</td>
+            <td><img class="tplanet" src="neptunicon.png"></td>
+        </tr>
+        <tr class="pt">
+            <td class="pt">Pluto</td>
+            <td><img class="tplanet" src="pluto2.png"></td>
+        </tr>
+    </table>
+    <div id="pfeilcontainer">Scroll für deine Ergebnisse<img id="pfeil" src="pfeil.webp" alt="Pfeil"></div>
+    <div id="ergebnisse"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>astroweb</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+<body id="horobody">
+    <script src="fut.js" defer></script>
+       <h1>ASTROWEB</h1>
+       <div class="profilcontainer">
+        <div class="profilicon"><img src="profil1.webp"></div>
+        <div class="profiltext">Mein Profil</div>
+    </div>
+        <div class="container1" >
+         <div class="bar1"></div>
+         <div class="bar2"></div>
+         <div class="bar3"></div>
+        </div>
+        <br>
+    <hr>
+    <table id="tabelle" style="display: none;">
+     <tr>
+         <td id="ho" class="td1"><a href="index.html">Startseite</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="horoskopeberechnen.html">Horoskope berechnen</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="QWSPZM.html">Quiz:<br> Welches Sternzeichen passt zu dir?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="QFS.html">Quiz:<br>Mit welchem Sternzeichen solltest du dich anfreunden?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="fut.html">Fragen & Tipps</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="memory.html">Memory Spiel</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="infos.html">Resourcen & Informationen</a></td>
+     </tr>
+    </table>
+       <h2 id="hb">Fragen & Tipps</h2>
+       <div class="content1">
+       <form class="heingabe">
+       <div>
+        <label for="hvname">Vorname: &nbsp; &nbsp;</label>
+        <input type="text" id="hvname" name="hvname" placeholder="Vorname"  required>
+       </div>
+        <div>
+        <label for="hnname">Nachname:&nbsp; </label>
+        <input type="text" id="hnname" name="hnname" placeholder="Nachname">
+       </div>
+       <div>
+        <label for="gtag">Geburtstag:&nbsp;</label>
+        <input type="date" id="gtag" name="gtag" required>
+       </div>
+       <div>
+        <label for="gzeit">Geburtszeit:</label>
+        <input type="time" id="gzeit" name="gzeit">
+       </div>
+       <div>
+       <label for="gort">Geburtsort:</label>
+       <input type="text" id="stadteingabe" placeholder="Stadt eingeben" required>
+       </div>
+       <button type="button" id="stadtsuchen">Suchen</button>
+       <p>Breitengrad: <span id="latitude">-</span></p>
+       <p>Längengrad: <span id="longitude">-</span></p>
+       <p>Zeitzone: <span id="timezone">-</span></p>
+       <button type='submit' name="action" value="generateHoroscope" >einreichen</button>
+       </div>
+    </form>
+    </div>
+    <div class="content2">
+        <div class="accordion">
+            <h3>Karriere und Berufe</h3>
+            <div class="Fragen">Welcher Beruf passt zu mir?</div>
+            <div class="antwort" id="a1"></div>
+            <div class="Fragen">Wie kann ich beruflichen Erfolg erreichen?</div>
+            <div class="antwort" id="a2"></div>
+            <div class="Fragen">Welche beruflichen Herausforderungen könnte ich erwarten?</div>
+            <div class="antwort" id="a3"></div>
+            <h3>Beziehungen & Partnerschaften</h3>
+            <div class="Fragen">Wo treffe ich meinen Partner?</div>
+            <div class="antwort" id="a4"></div>
+            <div class="Fragen">Wie sieht mein Partner aus?</div>
+            <div class="antwort" id="a5"></div>
+            <div class="Fragen">Wie gestaltet sich die Dynamik in meiner Beziehung?</div>
+            <div class="antwort" id="a6"></div>
+            <h3>Materielles</h3>
+            <div class="Fragen">Wo sehe ich Luxus und Genuss?</div>
+            <div class="antwort" id="a7"></div>
+            <div class="Fragen">Dein Wohlstand und finanzielle Lage</div>
+            <div class="antwort" id="a8"></div>
+          </div>
+          
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Memory</title>
+    <script src="memory.js" defer></script>
+</head>
+<body id="memo">
+       <h1>ASTROWEB</h1>
+       <div class="profilcontainer">
+        <div class="profilicon"><img src="profil1.webp"></div>
+        <div class="profiltext">Mein Profil</div>
+    </div>
+        <div class="container1" >
+         <div class="bar1"></div>
+         <div class="bar2"></div>
+         <div class="bar3"></div>
+        </div>
+        <br>
+    <hr>
+    <table id="tabelle" style="display: none;">
+     <tr>
+         <td id="ho" class="td1"><a href="index.html">Startseite</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="horoskopeberechnen.html">Horoskope berechnen</a></td>
+     <tr>
+     <tr>
+         <td class="td1"><a href="QWSPZM.html">Quiz:<br> Welches Sternzeichen passt zu dir?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="QFS.html">Quiz:<br>Mit welchem Sternzeichen solltest du dich anfreunden?</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="fut.html">Fragen & Tipps</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="memory.html">Memory Spiel</a></td>
+     </tr>
+     <tr>
+         <td class="td1"><a href="infos.html">Resourcen & Informationen</a></td>
+     </tr>
+    </table>
+       <p id="scorezahl">Memory <br><span id="score">Gefundene Paare: 0</span></p>
+       <div id="spielbrett"></div>
+       <div id="popup" class="popup">
+           <div class="popup-content">
+               <p>Glückwunsch! Du hast das Spiel gewonnen!</p>
+               <button id="neuesspielbutton">Neues Spiel</button>
+           </div>
+       </div>
+       <audio id="match-sound" src="match.wav"></audio>
+       <audio id="fertig-sound" src="fertig.wav"></audio>
+       <audio id="falsch-sound" src="falsch.mp3"></audio>
+       <script src="memory.js"></script>
+   </body>
+   </html>
