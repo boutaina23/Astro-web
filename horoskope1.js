@@ -21,7 +21,7 @@ else{
 }
 
 function getCoordinates(city) {
-    const apiKey = "e4ac6ac2143c412c9dbcebe0dc833e3a"; // Ersetze durch deinen API-Schlüssel
+    const apiKey = "e4ac6ac2143c412c9dbcebe0dc833e3a"; 
     const url = `https://api.opencagedata.com/geocode/v1/json?q=${encodeURIComponent(city)}&key=${apiKey}`;
 
     fetch(url)
@@ -527,5 +527,6 @@ function displayHoroscope(data) {
         var dgrad = adrehung * 30 +15
         document.querySelector("#kimg").style.transform = `rotate(${dgrad}deg)`
 }})
+
 
 
