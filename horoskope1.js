@@ -21,7 +21,7 @@ else{
 }
 
 function getCoordinates(city) {
-    const apiKey = "cb5dbe34c054712a5eedac5c07ef1d2"; // Ersetze durch deinen API-Schlüssel
+    const apiKey = "fcb5dbe34c054712a5eedac5c07ef1d2"; // Ersetze durch deinen API-Schlüssel
     const url = `https://api.opencagedata.com/geocode/v1/json?q=${encodeURIComponent(city)}&key=${apiKey}`;
 
     fetch(url)
