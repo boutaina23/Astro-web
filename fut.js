@@ -30,7 +30,7 @@ else{
 
 
 function getCoordinates(city) {
-    const apiKey = "e4ac6ac2143c412c9dbcebe0dc833e3a"; // Ersetze durch deinen API-Schlüssel
+    const apiKey = "fcb5dbe34c054712a5eedac5c07ef1d2"; // Ersetze durch deinen API-Schlüssel
     const url = `https://api.opencagedata.com/geocode/v1/json?q=${encodeURIComponent(city)}&key=${apiKey}`;
 
     fetch(url)
@@ -499,6 +499,4 @@ if (seventhhr== 11){
         a7.innerHTML = `Ein ausgeprägter Sinn für Luxus und Genuss könnte sich in der Wertschätzung von Spiritualität, Rückzug und innerer Erfüllung zeigen. Investitionen in Meditation, Selbstreflexion und altruistische Tätigkeiten könnten dazu dienen, den eigenen Lebensstil zu vertiefen und eine tiefere innere Zufriedenheit zu finden.`
         a8.innerHTML = `In finanzieller Hinsicht könnte der Fokus darauf liegen, Wohlstand durch Loslassen und spirituelle Transformation zu erreichen. Finanzieller Erfolg könnte durch Spenden, freiwillige Arbeit oder spirituelle Praktiken erreicht werden, wobei der Schwerpunkt auf der inneren Erfüllung und der Verwirklichung höherer Lebensziele liegt.`
     }
-
 }})
-
